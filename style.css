@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    background-color: azure;
+}
+h2{
+    color: Navy;
+    font-size: 40px;
+}
+p{
+     color: green;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+span{
+     color: red;
+    font-size: 40px;
+}
+
+textarea{
+     color: Navy;
+    font-size: 40px;
+}
